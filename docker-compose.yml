@@ -2,7 +2,7 @@ name: adk-leak-arena
 
 services:
   db:
-    image: pgvector/pgvector:pg16
+    image: pgvector/pgvector:0.8.7-pg16
     container_name: adk_leak_arena_db
     ports:
       - "54330:5432"

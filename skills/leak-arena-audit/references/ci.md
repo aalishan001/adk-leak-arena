@@ -16,7 +16,7 @@ jobs:
 
     services:
       postgres:
-        image: pgvector/pgvector:pg16
+        image: pgvector/pgvector:0.8.7-pg16
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres_admin_pass

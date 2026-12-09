@@ -62,7 +62,7 @@ pip install adk-leak-arena
 The arena needs PostgreSQL 16 with `pgvector`. The defaults expect it on `localhost:54330`:
 
 ```bash
-docker run -d --name adk_leak_arena_db -p 54330:5432 -e POSTGRES_PASSWORD=postgres_admin_pass -e POSTGRES_DB=memshield pgvector/pgvector:pg16
+docker run -d --name adk_leak_arena_db -p 54330:5432 -e POSTGRES_PASSWORD=postgres_admin_pass -e POSTGRES_DB=memshield pgvector/pgvector:0.8.7-pg16
 ```
 
 ```bash
@@ -124,7 +124,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgres:
-        image: pgvector/pgvector:pg16
+        image: pgvector/pgvector:0.8.7-pg16
         env: { POSTGRES_PASSWORD: postgres_admin_pass, POSTGRES_DB: memshield }
         ports: ["54330:5432"]
         options: --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 20
@@ -503,7 +503,7 @@ pip install -e ".[dev]"
 pytest -v
 ```
 
-The suite (66 tests at 0.2.1; 74 on `main`) needs the database on `localhost:54330`; CI runs it against a `pgvector/pgvector:pg16` service container. See [CONTRIBUTING.md](https://github.com/aalishan001/adk-leak-arena/blob/main/CONTRIBUTING.md) for adding attack scenarios or new `BaseMemoryService` targets, the AI-tools policy and review times, the [Code of Conduct](https://github.com/aalishan001/adk-leak-arena/blob/main/CODE_OF_CONDUCT.md), and [SECURITY.md](https://github.com/aalishan001/adk-leak-arena/blob/main/SECURITY.md) for intended use and vulnerability reporting.
+The suite (66 tests at 0.2.1; 74 on `main`) needs the database on `localhost:54330`; CI runs it against a `pgvector/pgvector:0.8.7-pg16` service container. See [CONTRIBUTING.md](https://github.com/aalishan001/adk-leak-arena/blob/main/CONTRIBUTING.md) for adding attack scenarios or new `BaseMemoryService` targets, the AI-tools policy and review times, the [Code of Conduct](https://github.com/aalishan001/adk-leak-arena/blob/main/CODE_OF_CONDUCT.md), and [SECURITY.md](https://github.com/aalishan001/adk-leak-arena/blob/main/SECURITY.md) for intended use and vulnerability reporting.
 
 ---
 
