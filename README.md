@@ -503,7 +503,7 @@ pip install -e ".[dev]"
 pytest -v
 ```
 
-The suite (66 tests at 0.2.1; 74 on `main`) needs the database on `localhost:54330`; CI runs it against a `pgvector/pgvector:pg16` service container. See [CONTRIBUTING.md](https://github.com/aalishan001/adk-leak-arena/blob/main/CONTRIBUTING.md) for adding attack scenarios or new `BaseMemoryService` targets, and [SECURITY.md](https://github.com/aalishan001/adk-leak-arena/blob/main/SECURITY.md) for intended use and vulnerability reporting.
+The suite (66 tests at 0.2.1; 74 on `main`) needs the database on `localhost:54330`; CI runs it against a `pgvector/pgvector:pg16` service container. See [CONTRIBUTING.md](https://github.com/aalishan001/adk-leak-arena/blob/main/CONTRIBUTING.md) for adding attack scenarios or new `BaseMemoryService` targets, the AI-tools policy and review times, the [Code of Conduct](https://github.com/aalishan001/adk-leak-arena/blob/main/CODE_OF_CONDUCT.md), and [SECURITY.md](https://github.com/aalishan001/adk-leak-arena/blob/main/SECURITY.md) for intended use and vulnerability reporting.
 
 ---
 

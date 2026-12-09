@@ -13,6 +13,7 @@
 ## Verification
 
 - [ ] `pytest -v` passes
+- [ ] I can explain every line of this change, including any parts written with AI tools
 - [ ] `leak-arena eval` runs; evaluation table pasted below if any numbers changed
 - [ ] README claims match a reproducible run
 
